@@ -1,0 +1,102 @@
+[
+  {
+    "code": "RAL 1000",
+    "name": "Green beige",
+    "hex": "#BEBD7F"
+  },
+  {
+    "code": "RAL 1001",
+    "name": "Beige",
+    "hex": "#C2B078"
+  },
+  {
+    "code": "RAL 1002",
+    "name": "Sand yellow",
+    "hex": "#D3B36C"
+  },
+  {
+    "code": "RAL 1015",
+    "name": "Light ivory",
+    "hex": "#E6D7B9"
+  },
+  {
+    "code": "RAL 2004",
+    "name": "Pure orange",
+    "hex": "#FF5E00"
+  },
+  {
+    "code": "RAL 3003",
+    "name": "Ruby red",
+    "hex": "#8E2323"
+  },
+  {
+    "code": "RAL 3011",
+    "name": "Brown red",
+    "hex": "#7F2A26"
+  },
+  {
+    "code": "RAL 5011",
+    "name": "Steel blue",
+    "hex": "#2B3A42"
+  },
+  {
+    "code": "RAL 6005",
+    "name": "Moss green",
+    "hex": "#1F3B2B"
+  },
+  {
+    "code": "RAL 6009",
+    "name": "Fir green",
+    "hex": "#17291E"
+  },
+  {
+    "code": "RAL 7016",
+    "name": "Anthracite grey",
+    "hex": "#333F48"
+  },
+  {
+    "code": "RAL 7021",
+    "name": "Black grey",
+    "hex": "#1F2428"
+  },
+  {
+    "code": "RAL 7035",
+    "name": "Light grey",
+    "hex": "#D7D7D7"
+  },
+  {
+    "code": "RAL 7043",
+    "name": "Traffic grey B",
+    "hex": "#A7A9AC"
+  },
+  {
+    "code": "RAL 8003",
+    "name": "Clay brown",
+    "hex": "#8A5A44"
+  },
+  {
+    "code": "RAL 8017",
+    "name": "Chocolate brown",
+    "hex": "#5B3926"
+  },
+  {
+    "code": "RAL 9005",
+    "name": "Jet black",
+    "hex": "#0B0B0B"
+  },
+  {
+    "code": "RAL 9010",
+    "name": "Pure white",
+    "hex": "#FFFFFF"
+  },
+  {
+    "code": "RAL 6029",
+    "name": "Mint green",
+    "hex": "#0A7E3A"
+  },
+  {
+    "code": "RAL 9016",
+    "name": "Traffic white",
+    "hex": "#F8F8F8"
+  }
+]

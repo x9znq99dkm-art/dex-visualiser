@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DEX Spray Coatings — UPVC Colour Visualiser</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets_COMPANYLOGO.png" alt="DEX Spray Coatings" class="brand-logo">
+        <div class="brand-text">
+          <div class="brand-title">DEX Spray Coatings</div>
+          <div class="brand-tag">Professional UPVC Spraying Across the UK</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <button id="quoteBtn" class="btn btn-primary">Get Quote</button>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="leftpanel">
+        <div class="uploadcard">
+          <div class="upload-header">
+            <div class="h1">Start your visualiser</div>
+            <div class="muted">Upload a photo of your door, window, fascia, or conservatory</div>
+          </div>
+          <div id="dropzone" class="dropzone">
+            <input id="fileInput" type="file" accept="image/*" hidden>
+            <div class="dz-content">
+              <svg class="camera" width="48" height="48" viewBox="0 0 24 24"><path fill="currentColor" d="M12 9a3 3 0 100 6 3 3 0 000-6zm8-2h-2.2l-1.6-2H7.8L6.2 7H4a2 2 0 00-2 2v8a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/></svg>
+              <div class="dz-text">Drag & drop a photo here, or <span id="browse">browse</span></div>
+            </div>
+          </div>
+
+          <div class="controls-row">
+            <div class="control">
+              <label class="label">Color</label>
+              <input id="colorPicker" type="color" value="#C43B08" class="color-input">
+            </div>
+            <div class="control">
+              <label class="label">Brush</label>
+              <input id="brushSize" type="range" min="6" max="120" value="32">
+            </div>
+            <div class="control">
+              <label class="label">Mode</label>
+              <button id="modeBtn" class="btn btn-ghost">Erase</button>
+            </div>
+            <div class="control">
+              <label class="label">Auto</label>
+              <button id="autoMaskBtn" class="btn btn-ghost">Auto-Mask</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="palettecard">
+          <div class="palette-header">
+            <input id="ralSearch" placeholder="Search RAL code or name…" class="ral-search">
+            <div class="muted">Classic + Design palettes (embedded)</div>
+          </div>
+          <div id="palette" class="palette"></div>
+        </div>
+      </section>
+
+      <section class="rightpanel">
+        <div class="canvas-wrap">
+          <div class="viewer">
+            <div id="beforeAfterContainer" class="before-after">
+              <canvas id="origCanvas" class="before"></canvas>
+              <div id="overlay" class="overlay"><canvas id="resultCanvas"></canvas></div>
+              <div id="slider" class="slider" title="Drag to compare"></div>
+            </div>
+            <canvas id="maskCanvas" class="mask"></canvas>
+          </div>
+          <div class="previewbar">
+            <div class="preview-label">Preview</div>
+            <canvas id="zoomCanvas" class="zoom"></canvas>
+            <div class="actions">
+              <button id="downloadBtn" class="btn btn-primary">Download</button>
+              <button id="attachResult" class="btn btn-ghost">Attach Preview</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>© DEX Spray Coatings — <span class="muted">Powered by a secure client-side visualiser</span></div>
+    </footer>
+  </div>
+
+  <!-- Quote Modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="modalClose" class="modal-close" aria-label="Close">&times;</button>
+      <h2 id="modalTitle">Request a Quote</h2>
+      <p class="muted">We'll receive your preview and be in touch at <strong>riojbrown@dexspraycoatings.co.uk</strong></p>
+      <form id="quoteForm" method="POST" action="https://formsubmit.co/riojbrown@dexspraycoatings.co.uk" enctype="multipart/form-data">
+        <input type="hidden" name="_subject" value="New Quote Request - DEX Spray Coatings Visualiser">
+        <input type="hidden" name="_autoresponse" value="Thanks — we received your request.">
+        <input type="hidden" name="resultImage" id="resultImageField">
+        <input type="hidden" name="selectedRAL" id="selectedRALField">
+        <label class="label">Name</label><input name="name" required>
+        <label class="label">Email</label><input type="email" name="email" required>
+        <label class="label">Phone (optional)</label><input name="phone">
+        <label class="label">Postcode</label><input name="postcode">
+        <label class="label">Notes</label><textarea name="notes" rows="3"></textarea>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">Send Quote</button>
+          <button type="button" id="modalCancel" class="btn btn-ghost">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app-github.js"></script>
+</body>
+</html>
